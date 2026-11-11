@@ -300,3 +300,5 @@ h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.4v
 .qpop-cta .btn-green-outline:hover{background:rgba(255,255,255,.12);color:#fff}
 .qpop-no{margin-top:14px;background:none;border:0;color:var(--soft);font-size:15px;cursor:pointer;text-decoration:underline}
 .qpop-no:hover{color:#fff}
+.price .note{margin-top:10px;font-size:15px;color:var(--soft)}
+.pricing-light .price .note{color:var(--muted)}
